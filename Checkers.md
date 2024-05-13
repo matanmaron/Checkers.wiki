@@ -27,7 +27,8 @@ As Matan's early foray into game development, Checkers represents a significant 
 
 # **References**
 Maron, Matan. (2019). "Checkers." | 
-https://matanmaron.wixsite.com/home
+https://matanmaron.wixsite.com/home | 
+https://matanmaron.itch.io/checkers
 
 # **Category**
 Video Games | 
